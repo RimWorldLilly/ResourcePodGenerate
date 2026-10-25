@@ -23,7 +23,14 @@
     <!-- <li>Mlie.CaptureThem</li> -->
     <!-- <li>brrainz.harmony</li> -->
   <!-- </loadAfter> -->
-  <description>자원 낙하 포드(Resource Pod)의 생성량을 조정하는 모드입니다.
+  <description>
+A mod that adjusts the amount of resources generated in Resource Pods.
+
+Patches the base game's resource pod generation system to let you configure the minimum and maximum total market value of resources contained in the pods, the minimum and maximum stack size, and the maximum number of pods generated at once. It also expands the variety of resources that can be generated.
+
+All values can be adjusted in the mod settings. The default values are a total market value of 10,000–1,000,000, a stack size of 100–10,000, and a maximum of 100 pods. Increasing these values can generate massive amounts of resources and significantly affect game balance.
+  
+  자원 낙하 포드(Resource Pod)의 생성량을 조정하는 모드입니다.
 
 기본 게임의 자원 포드 생성 방식을 패치해 포드에 들어가는 자원의 총 시장가치 최소·최대, 자원 스택의 최소·최대 수량, 한 번에 생성되는 포드의 최대 개수를 설정할 수 있습니다. 자원 종류도 더 다양하게 생성되도록 조정합니다.
 

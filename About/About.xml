@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Resource PodGenerate Patch</name>
   <packageId>Lilly.ResourcePodGenerate</packageId>
   <author>Lilly</author>
   <url>https://github.com/lilly1987</url>
+  <modIconPath>Lilly_64</modIconPath>
   <supportedVersions>
     <li>1.6</li>
     <li>1.7</li>
@@ -35,5 +36,5 @@ All values can be adjusted in the mod settings. The default values are a total m
 기본 게임의 자원 포드 생성 방식을 패치해 포드에 들어가는 자원의 총 시장가치 최소·최대, 자원 스택의 최소·최대 수량, 한 번에 생성되는 포드의 최대 개수를 설정할 수 있습니다. 자원 종류도 더 다양하게 생성되도록 조정합니다.
 
 모드 설정에서 각 수치를 변경할 수 있으며, 기본값은 총 시장가치 10,000~1,000,000, 스택 수량 100~10,000, 최대 포드 100개입니다. 값을 높이면 자원이 대량으로 생성되어 게임 밸런스에 큰 영향을 줄 수 있습니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.6</modVersion>
 </ModMetaData>

@@ -21,3 +21,7 @@ RimWorld 1.7 자원 낙하 포드의 생성 내용을 조정하는 모드입니�
 - .NET SDK 10 이상
 
 모드 루트의 `Build.bat`을 실행하세요. 빌드 결과는 `Assemblies/ResourcePodGenerateLillyPatch.dll`입니다.
+
+## GitHub Actions 빌드
+
+브랜치 push와 수동 실행을 지원합니다. Windows 러너와 .NET SDK 10을 사용하고 `RimWorldModBase/dll`의 세 참조 DLL로 빌드합니다. 변경된 DLL만 `Assemblies/ResourcePodGeneratePatch.dll`에 커밋하며, About 버전과 CHANGELOG도 같은 빌드 커밋에서 갱신합니다.

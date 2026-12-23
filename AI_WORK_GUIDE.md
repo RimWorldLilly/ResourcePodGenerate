@@ -16,7 +16,7 @@
 - `Source/Settings.cs`: persisted settings, normalization and defaults.
 - `Source/ModUI.cs`: Mod Settings window.
 - `Build.bat`: root Release build.
-- `Assemblies/ResourcePodGenerateLillyPatch.dll`: build output.
+- `Assemblies/ResourcePodGeneratePatch.dll`: build output.
 
 ## Implementation notes
 
@@ -30,4 +30,8 @@
 
 ## Build
 
-Target framework `net10.0`. References are game-root `Assembly-CSharp.dll`, game-root `UnityStubs.dll`, and Harmony 3.0. Output is `Assemblies/ResourcePodGenerateLillyPatch.dll`. Run root `Build.bat`.
+Target framework `net10.0`. References are game-root `Assembly-CSharp.dll`, game-root `UnityStubs.dll`, and Harmony 3.0. Output is `Assemblies/ResourcePodGeneratePatch.dll`. Run root `Build.bat`.
+
+## GitHub Actions
+
+`.github/workflows/build.yml` checks out `RimWorldModBase/dll`, installs .NET SDK 10, and builds `Source/ResourcePodGenerate.csproj` with `GameRoot` and `HarmonyPath` pointing to those reference files. The project assembly name matches the existing output `ResourcePodGeneratePatch.dll`. A changed Release DLL is committed to `Assemblies/ResourcePodGeneratePatch.dll`; unchanged output creates no commit. The build commit updates `About/About.xml` and `CHANGELOG.txt` and includes `[skip ci]`.

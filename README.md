@@ -25,3 +25,7 @@ The mod replaces the vanilla resource-pod Generate method with the same high-lev
 - .NET SDK 10 or later
 
 Run `Build.bat` from the mod root. The project uses game-root `Assembly-CSharp.dll` and `UnityStubs.dll` plus Harmony 3.0. Output: `Assemblies/ResourcePodGenerateLillyPatch.dll`.
+
+## GitHub Actions build
+
+Every branch push and manual workflow run builds the Release DLL on `windows-latest` with .NET SDK 10. CI uses the three reference assemblies from `RimWorldModBase/dll`. When the generated DLL differs, only `Assemblies/ResourcePodGeneratePatch.dll` is committed back to the same branch; About version and CHANGELOG are updated in that build commit.

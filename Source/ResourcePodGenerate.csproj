@@ -3,7 +3,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <OutputType>Library</OutputType>
     <RootNamespace>Lilly.ResourcePodGenerate</RootNamespace>
-    <AssemblyName>ResourcePodGenerateLillyPatch</AssemblyName>
+    <AssemblyName>ResourcePodGeneratePatch</AssemblyName>
     <OutputPath>..\Assemblies\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <DebugType>none</DebugType>

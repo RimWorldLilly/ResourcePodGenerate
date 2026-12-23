@@ -38,5 +38,5 @@ if not exist "%HARMONY_DLL%" (
 dotnet build "Source\ResourcePodGenerate.csproj" --configuration Release --nologo
 if errorlevel 1 exit /b 1
 
-echo Build succeeded: "%~dp0Assemblies\ResourcePodGenerateLillyPatch.dll"
+echo Build succeeded: "%~dp0Assemblies\ResourcePodGeneratePatch.dll"
 exit /b 0

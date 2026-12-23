@@ -38,7 +38,7 @@ namespace Lilly.ResourcePodGenerate
             ThingDef thingDef = ThingSetMaker_ResourcePod.RandomPodContentsDef(false);
 
             while (thingDef != null &&
-                   remainingValue > thingDef.BaseMarketValue &&
+                   (outThings.Count == initialCount || remainingValue > thingDef.BaseMarketValue) &&
                    outThings.Count - initialCount < settings.maxStacksPerPod)
             {
                 ThingDef stuff = GenStuff.RandomStuffByCommonalityFor(thingDef, TechLevel.Undefined);

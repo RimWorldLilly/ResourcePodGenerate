@@ -16,6 +16,14 @@ namespace Lilly.ResourcePodGenerate
         public ResourcePodGenerateMod(ModContentPack content) : base(content)
         {
             CurrentSettings = GetSettings<ResourcePodGenerateSettings>();
+            if (CurrentSettings != null)
+            {
+                marketMinBuffer = CurrentSettings.marketValueMin.ToString();
+                marketMaxBuffer = CurrentSettings.marketValueMax.ToString();
+                stackMinBuffer = CurrentSettings.stackCountMin.ToString();
+                stackMaxBuffer = CurrentSettings.stackCountMax.ToString();
+                maxStacksBuffer = CurrentSettings.maxStacksPerPod.ToString();
+            }
         }
 
         public override string SettingsCategory()

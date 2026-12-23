@@ -1,40 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Resource PodGenerate Patch</name>
-  <packageId>Lilly.ResourcePodGenerate</packageId>
+  <name>Resource Pod Generate</name>
   <author>Lilly</author>
-  <url>https://github.com/lilly1987</url>
-  <modIconPath>Lilly_64</modIconPath>
-  <supportedVersions>
-    <li>1.6</li>
-    <li>1.7</li>
-  </supportedVersions>
-  <!-- <modDependencies> -->
-    <!-- <li> -->
-      <!-- <packageId>brrainz.harmony</packageId> -->
-      <!-- <displayName>Harmony</displayName> -->
-      <!-- <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl> -->
-      <!-- <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl> -->
-    <!-- </li> -->
-    <!-- <li> -->
-      <!-- <packageId>Mlie.CaptureThem</packageId> -->
-    <!-- </li> -->
-  <!-- </modDependencies> -->
-  <!-- <loadAfter> -->
-    <!-- <li>Mlie.CaptureThem</li> -->
-    <!-- <li>brrainz.harmony</li> -->
-  <!-- </loadAfter> -->
-  <description>
-A mod that adjusts the amount of resources generated in Resource Pods.
+  <packageId>Lilly.ResourcePodGenerate</packageId>
+  <url>https://github.com/RimWorldLilly/ResourcePodGenerate</url>
+  <modIconPath>Textures/Lilly_64.png</modIconPath>
+  <supportedVersions><li>1.7</li></supportedVersions>
+  <modDependencies>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
+  </modDependencies>
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>Adjusts the market value, item stack sizes and number of separate item stacks generated inside RimWorld resource pods.
 
-Patches the base game's resource pod generation system to let you configure the minimum and maximum total market value of resources contained in the pods, the minimum and maximum stack size, and the maximum number of pods generated at once. It also expands the variety of resources that can be generated.
+RimWorld 자원 낙하 포드 안에 생성되는 자원의 총 시장가치와 스택 수량, 개별 아이템 스택 개수를 조정합니다.
 
-All values can be adjusted in the mod settings. The default values are a total market value of 10,000–1,000,000, a stack size of 100–10,000, and a maximum of 100 pods. Increasing these values can generate massive amounts of resources and significantly affect game balance.
-  
-  자원 낙하 포드(Resource Pod)의 생성량을 조정하는 모드입니다.
+More details:
+https://github.com/RimWorldLilly/ResourcePodGenerate#readme
 
-기본 게임의 자원 포드 생성 방식을 패치해 포드에 들어가는 자원의 총 시장가치 최소·최대, 자원 스택의 최소·최대 수량, 한 번에 생성되는 포드의 최대 개수를 설정할 수 있습니다. 자원 종류도 더 다양하게 생성되도록 조정합니다.
-
-모드 설정에서 각 수치를 변경할 수 있으며, 기본값은 총 시장가치 10,000~1,000,000, 스택 수량 100~10,000, 최대 포드 100개입니다. 값을 높이면 자원이 대량으로 생성되어 게임 밸런스에 큰 영향을 줄 수 있습니다.</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.6</modVersion>
+Source code:
+https://github.com/RimWorldLilly/ResourcePodGenerate</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.7</modVersion>
 </ModMetaData>

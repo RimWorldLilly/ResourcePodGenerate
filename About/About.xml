@@ -14,10 +14,20 @@
 
 RimWorld 자원 낙하 포드 안에 생성되는 자원의 총 시장가치와 스택 수량, 개별 아이템 스택 개수를 조정합니다.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/ResourcePodGenerate/blob/master/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/ResourcePodGenerate/blob/master/LICENSE
+
 More details:
 https://github.com/RimWorldLilly/ResourcePodGenerate#readme
 
 Source code:
 https://github.com/RimWorldLilly/ResourcePodGenerate</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.13</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.14</modVersion>
 </ModMetaData>

@@ -1,4 +1,5 @@
-v1.0.16
+v1.0.18
+- [빌드] GitHub Actions에서 .NET 10 Release DLL 빌드 및 Assemblies 자동 반영
 - [문서/About] 자원 포드 시장가치 예산, 스택 수량, 포드당 개별 항목 수 기본값과 Harmony 의존성 및 생성 방식 설명 보강.
 
 v1.0.15
@@ -28,6 +29,7 @@ v1.0.7
 
 v1.0.6
 - Update
+
 
 
 

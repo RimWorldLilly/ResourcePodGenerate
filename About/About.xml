@@ -11,24 +11,35 @@
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li></loadAfter>
   <description>[한국어]
-RimWorld 1.7의 자원 낙하 포드(Resource Pod)에 생성되는 자원의 총 시장가치, 각 스택의 수량, 포드 안에 들어가는 개별 아이템 스택 수를 조정합니다. 바닐라 자원 후보 선택과 재료 선택 흐름은 재사용하면서 생성 예산과 수량을 설정할 수 있습니다.
+RimWorld 1.7의 바닐라 자원 낙하 포드에 들어가는 내용물의 생성 규모를 조정합니다. 포드 안에 생성될 자원의 총 시장가치, 각 아이템 스택의 수량 범위, 포드 한 개에 들어갈 개별 스택 수를 설정할 수 있습니다.
 
-[주요 설정]
-• 총 시장 가치: 포드 내용물의 최소·최대 시장가치 예산. 기본값은 10,000~1,000,000입니다.
-• 스택 수량: 개별 아이템 스택의 최소·최대 수량. 기본값은 100~10,000이며, 실제 수량은 해당 ThingDef의 최대 스택 크기를 넘지 않습니다.
-• 포드당 개별 항목 최대 개수: 한 포드에 생성할 별도 아이템 스택의 최대 개수. 기본값은 100이며, 포드 사건의 발생 횟수를 뜻하지 않습니다.
-• 설정값은 유효 범위로 보정되며 기본값 복원을 지원합니다.
+[사용 방법]
+1. 옵션 > 모드 설정에서 **Resource Pod Generate**를 엽니다.
+2. 포드 내용물의 **총 시장가치 최소·최대**를 설정합니다. 기본값은 10,000~1,000,000입니다.
+3. **스택 수량 최소·최대**를 조정합니다. 기본값은 100~10,000이며, 실제 수량은 각 아이템의 최대 스택 크기를 넘지 않습니다.
+4. **포드당 개별 항목 최대 개수**를 설정합니다. 기본값은 100개이며 이는 포드 수나 사건 발생 횟수가 아니라 한 포드에 들어가는 아이템 스택 수입니다.
+5. 기본값 복원 버튼으로 초기 설정을 되돌릴 수 있습니다. 설정은 유효 범위로 보정되어 저장됩니다.
 
-[작동 방식 및 호환성]
-바닐라 자원 포드 생성 메서드의 생성 흐름을 직접 대체해 저장된 설정을 적용합니다. IL 상수나 로컬 변수 번호에 의존하는 Transpiler 방식은 사용하지 않습니다. Harmony 3.0이 필요합니다.
+[적용 범위 및 의존성]
+설정은 새로 생성되는 바닐라 자원 포드의 내용물에 자동 적용됩니다. 낙하 포드 사건의 발생 빈도나 포드 자체의 개수는 변경하지 않습니다. Harmony 3.0이 필요합니다.
 
 [English]
-Adjusts the total market-value budget, item stack quantity range, and maximum number of separate item stacks generated inside vanilla resource pods. Defaults are 10,000–1,000,000 market value, 100–10,000 items per stack (still limited by each ThingDef's stack limit), and 100 entries per pod. Vanilla resource and stuff selection are reused. Settings are clamped to valid ranges and can be reset to defaults. Requires Harmony 3.0.
+Adjusts the contents of vanilla RimWorld 1.7 resource pods: total market value, item quantity per stack, and the maximum number of separate item stacks in each pod.
 
-More details:
+[How to use]
+1. Open **Options > Mod Settings > Resource Pod Generate**.
+2. Set the minimum and maximum **total market value**. Defaults are 10,000–1,000,000.
+3. Set the minimum and maximum **item quantity per stack**. Defaults are 100–10,000; each ThingDef's own stack limit still applies.
+4. Set the **maximum number of entries per pod**. The default is 100. This is the number of separate item stacks in one pod, not the number of pods or drop-pod events.
+5. Use the reset control to restore defaults. Values are clamped to valid ranges and saved in Mod Settings.
+
+[Scope and requirements]
+Settings apply automatically to the contents of newly generated vanilla resource pods. They do not change the frequency of pod events or the number of pods spawned. Harmony 3.0 is required.
+
+[More details]
 https://github.com/RimWorldLilly/ResourcePodGenerate/blob/main/README_KO.md
 
-Source code:
+[Source code]
 https://github.com/RimWorldLilly/ResourcePodGenerate</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.18</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.19</modVersion>
 </ModMetaData>
